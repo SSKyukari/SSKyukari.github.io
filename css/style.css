@@ -1,0 +1,75 @@
+/* ========== 色の設定（ここを変えると全体の色が変わる） ========== */
+:root {
+  --bg: #f7f7f5;
+  --surface: #ffffff;
+  --ink: #1d2330;
+  --muted: #566070;
+  --line: #e0e0dc;
+  --accent: #2f5bd0;
+}
+
+/* ========== 基本 ========== */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: "Noto Sans JP", sans-serif; line-height: 1.8; color: var(--ink); background: var(--bg); }
+img { display: block; max-width: 100%; height: auto; }
+h1, h2, h3, p, ul { margin: 0; }
+ul { padding: 0; list-style: none; }
+a { color: inherit; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.container { width: min(1040px, 100% - 40px); margin-inline: auto; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* ========== ヘッダー ========== */
+.header { background: var(--surface); border-bottom: 1px solid var(--line); }
+.header__inner { width: min(1040px, 100% - 40px); margin-inline: auto; min-height: 64px; display: flex; align-items: center; justify-content: space-between; }
+.header__logo { font-weight: 700; font-size: 18px; text-decoration: none; }
+.header__nav { display: flex; gap: 24px; font-size: 14px; }
+.header__nav a { padding-block: 10px; text-decoration: none; }
+
+/* ========== 自己紹介 ========== */
+.intro { padding-block: 96px; }
+.intro__label { font-size: 14px; font-weight: 700; letter-spacing: .1em; color: var(--accent); }
+.intro__title { margin-top: 12px; font-size: clamp(28px, 6vw, 44px); line-height: 1.5; }
+.intro__text { margin-top: 24px; max-width: 36em; color: var(--muted); }
+.intro__button, .work__link { display: inline-block; padding: 12px 32px; border-radius: 999px; background: var(--accent); color: #fff; font-weight: 700; font-size: 15px; text-decoration: none; }
+.intro__button { margin-top: 32px; }
+
+/* ========== 共通の見出し ========== */
+.section { padding-block: 80px; border-top: 1px solid var(--line); }
+.section--white { background: var(--surface); }
+.section__title { font-size: 28px; }
+.section__lead { margin-top: 8px; color: var(--muted); }
+
+/* ========== 作品カード ========== */
+.work { margin-top: 40px; display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: center; padding: 32px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; }
+.work__thumb { display: block; overflow: hidden; border: 1px solid var(--line); border-radius: 8px; }
+.work__type { font-size: 13px; font-weight: 700; color: var(--accent); }
+.work__title { margin-top: 4px; font-size: 24px; }
+.work__text { margin-top: 12px; font-size: 15px; color: var(--muted); }
+.work__points { margin-top: 16px; padding-left: 1.2em; list-style: disc; font-size: 14px; }
+.work__tags { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px; }
+.work__tags li { padding: 2px 12px; border: 1px solid var(--line); border-radius: 999px; font-size: 12px; color: var(--muted); }
+.work__link { margin-top: 24px; }
+
+/* ========== できること ========== */
+.skills { margin-top: 32px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.skill { padding: 24px; background: var(--bg); border-radius: 12px; }
+.skill__title { font-size: 17px; }
+.skill__text { margin-top: 8px; font-size: 14px; color: var(--muted); }
+
+/* ========== フッター ========== */
+.footer { padding: 40px 20px; background: var(--ink); color: #fff; text-align: center; font-size: 12px; }
+
+/* ========== スマホ・タブレット表示 ========== */
+@media (max-width: 768px) {
+  .intro { padding-block: 56px; }
+  .section { padding-block: 56px; }
+  .work { grid-template-columns: 1fr; gap: 24px; padding: 20px; }
+  .skills { grid-template-columns: 1fr; gap: 16px; }
+}
+
+/* 動きを減らす設定の人には、なめらかスクロールを使わない */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

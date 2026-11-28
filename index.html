@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SSKyukari｜Web制作ポートフォリオ</title>
+  <meta name="description" content="メディア情報学科の大学生によるWeb制作ポートフォリオ。Webサイト・ランディングページの制作例を掲載しています。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== ヘッダー ========== -->
+  <header class="header">
+    <div class="header__inner">
+      <a class="header__logo" href="./">SSKyukari</a>
+      <nav class="header__nav" aria-label="ページ内メニュー">
+        <a href="#works">作品</a>
+        <a href="#skills">できること</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== 自己紹介 ========== -->
+    <section class="intro">
+      <div class="container">
+        <p class="intro__label">Web Portfolio</p>
+        <h1 class="intro__title">伝わるWebページを、<br>ていねいに作ります。</h1>
+        <p class="intro__text">メディア情報学科の大学生です。Webサイトやランディングページ（1枚で完結する紹介ページ）の制作をしています。パソコンでもスマートフォンでも読みやすいページを心がけています。</p>
+        <a class="intro__button" href="#works">作品を見る</a>
+      </div>
+    </section>
+
+    <!-- ========== 作品 ========== -->
+    <!-- 作品を増やすときは <article class="work"> をまるごとコピーする -->
+    <section class="section" id="works">
+      <div class="container">
+        <h2 class="section__title">作品</h2>
+        <p class="section__lead">どちらも、架空のお店を想定して作った見本サイトです。</p>
+
+        <article class="work">
+          <a class="work__thumb" href="komorebi-coffee/" tabindex="-1" aria-hidden="true">
+            <img src="images/komorebi-coffee.jpg" alt="" width="960" height="600" loading="lazy">
+          </a>
+          <div class="work__body">
+            <p class="work__type">カフェの1ページサイト</p>
+            <h3 class="work__title">こもれび珈琲</h3>
+            <p class="work__text">住宅街の自家焙煎カフェを想定したサイトです。落ち着いた配色と明朝体の見出しで、お店の空気が伝わるようにしました。</p>
+            <ul class="work__points">
+              <li>色をまとめて管理し、あとから変えやすいCSSにした</li>
+              <li>スマホ用の開閉メニューを実装した</li>
+              <li>スクロールに合わせて、内容がふわっと表示される</li>
+            </ul>
+            <ul class="work__tags" aria-label="使ったもの">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Canva</li>
+            </ul>
+            <a class="work__link" href="komorebi-coffee/">サイトを見る<span class="visually-hidden">（こもれび珈琲）</span></a>
+          </div>
+        </article>
+
+        <article class="work">
+          <a class="work__thumb" href="hajime-gym/" tabindex="-1" aria-hidden="true">
+            <img src="images/hajime-gym.jpg" alt="" width="960" height="600" loading="lazy">
+          </a>
+          <div class="work__body">
+            <p class="work__type">無料体験申し込み用ランディングページ</p>
+            <h3 class="work__title">はじめジム</h3>
+            <p class="work__text">運動初心者向けのパーソナルジムを想定したページです。不安の解消から予約まで、順番に読み進められる構成にしました。Figmaでパソコン版とスマホ版をデザインしてから作っています。</p>
+            <ul class="work__points">
+              <li>Figmaで決めた色と、CSSの色の設定をそろえた</li>
+              <li>予約フォームに入力チェックとエラー表示を付けた（見本のため送信はされません）</li>
+              <li>スマホでは、画面下に予約ボタンが表示される</li>
+            </ul>
+            <ul class="work__tags" aria-label="使ったもの">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Figma</li>
+            </ul>
+            <a class="work__link" href="hajime-gym/">サイトを見る<span class="visually-hidden">（はじめジム）</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== できること ========== -->
+    <section class="section section--white" id="skills">
+      <div class="container">
+        <h2 class="section__title">できること</h2>
+        <ul class="skills">
+          <li class="skill">
+            <h3 class="skill__title">Webサイト・LP制作</h3>
+            <p class="skill__text">デザインをもとに、スマホ対応のページを作ります。</p>
+          </li>
+          <li class="skill">
+            <h3 class="skill__title">バナー制作</h3>
+            <p class="skill__text">SNSや広告で使う画像を作ります。</p>
+          </li>
+          <li class="skill">
+            <h3 class="skill__title">動画編集</h3>
+            <p class="skill__text">カットやテロップ入れなどの編集をします。</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 連絡先：クラウドワークスなどのプロフィールURLが決まったら、ここに追加する -->
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 SSKyukari</p>
+    <p>掲載している店舗は架空です。作品画像内の写真：Unsplash（撮影者名は各サイトの下部に記載）</p>
+  </footer>
+
+</body>
+</html>

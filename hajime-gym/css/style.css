@@ -94,7 +94,7 @@ ul, ol { list-style: none; }
 .feature { padding: 32px 32px 36px; border-radius: 16px; background: var(--surface); }
 .feature__img { width: 100%; aspect-ratio: 304 / 200; object-fit: cover; border-radius: 10px; background: var(--line); }
 .feature__num { margin-top: 16px; font: 600 40px/1 var(--font-en); color: var(--accent); }
-.feature__title { margin-top: 16px; font-size: 22px; line-height: 1.45; }
+.feature__title { margin-top: 16px; font-size: 22px; line-height: 1.45; text-wrap: balance; word-break: auto-phrase; }
 .feature__text { margin-top: 16px; font-size: 15px; line-height: 1.8; color: var(--muted); }
 
 /* ---------- 体験の流れ ---------- */
